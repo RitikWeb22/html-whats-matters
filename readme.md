@@ -1,29 +1,34 @@
-Making html file ✅
+HTML Basics Practice 🚀
 
-making boilerplate✅
+This project contains my first practice files while learning HTML.
+I focused on understanding the structure of a webpage and different HTML tags with practical examples.
 
-understanding tags = Any thing is Return in the <> less than and greater than signs between is called tags for example - <dog>, <chacha> ✅
+✅ What I Learned
 
-understanding h1- h6 ✅
+Making an HTML file → Creating .html files to run in the browser.
 
-understanding p ✅
+Boilerplate → Using <!DOCTYPE html>, <html>, <head>, and <body> to start any HTML page.
 
-understanding br, hr ✅
+Tags → Anything written inside < > is called a tag. Example: <p>, <h1>.
 
-understanding formatting ✅
+Headings (h1–h6) → Used for page titles and section headings.
 
-understanding img ✅
+Paragraph (p) → Writing text content.
 
-understanding span = span is a inline element . ✅
+Line breaks & horizontal lines → <br> for break, <hr> for divider.
 
-understanding a ✅
+Formatting → <b>, <i>, <u>, <strong>, <em>.
 
-understanding div = Div is a retangular box for weight is 100% but the height is 0.✅
+Images (img) → Adding images using the src attribute.
 
-understanding id ✅
+Span → An inline container for styling small parts of text.
 
-understanding class ✅
+Links (a) → Adding hyperlinks to websites or sections.
 
-understanding lists ✅
+Div → A block-level container (full width by default, height grows with content).
 
-understanding forms ✅
+ID & Class → Used for uniquely identifying or grouping elements.
+
+Lists → Ordered (ol) and unordered (ul) lists.
+
+Forms → Creating input fields, buttons, and form elements.
